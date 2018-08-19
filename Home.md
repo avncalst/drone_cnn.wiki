@@ -20,4 +20,10 @@ To test the trained neural network run:
 
 The test video is made using _VSDC free video editor_.
 # videos
-* [artificial intelligence for object avoidance -YouTube](https://www.youtube.com/watch?v=9Z6IwYKWYtY&feature=youtu.be)
+* [artificial intelligence for object avoidance - YouTube](https://www.youtube.com/watch?v=9Z6IwYKWYtY&feature=youtu.be)
+* [artificial intelligence for object avoidance - DIY blog](https://diydrones.com/profiles/blogs/obstacle-avoidance-using-a-convolution-neural-network) 
+* [CNN for obstacle avoidance - YouTube](https://www.youtube.com/watch?v=LY7nqEQ_kP0&feature=youtu.be)
+* [CNN for obstacle avoidance - DIY blog](https://diydrones.com/profiles/blogs/convolutional-neural-network-2-for-advoiding-obstacles)
+
+# references
+The CNN part of the code is inspired on the work of Adrian Rosebrock, [Adrian Rosebrock site](https://www.pyimagesearch.com/author/adrian/)
