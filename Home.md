@@ -18,7 +18,7 @@ To test the trained neural network run:
 * python avc_video_1.py -v ./IA_video.avi for testing streaming video
 * test_avcnet_1.py -m ./avcnet_best_1.hdf5 -i ./examp/mccb_5.jpg -s ./pics/mccb_5.jpg in case of images
 
-The test video, IA_video.avi at  is made using _VSDC free video editor_.
+The test video, IA_video.avi at avcNet, is made using _VSDC free video editor_.
 # videos
 * [artificial intelligence for object avoidance - YouTube](https://www.youtube.com/watch?v=9Z6IwYKWYtY&feature=youtu.be)
 * [artificial intelligence for object avoidance - DIY blog](https://diydrones.com/profiles/blogs/obstacle-avoidance-using-a-convolution-neural-network) 
