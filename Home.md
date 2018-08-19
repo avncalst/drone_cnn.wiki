@@ -15,7 +15,7 @@ To resize/convert the captured images _FastStone_ image viewer is used. Select t
 To train the neural network, open a terminal and run train_avcnet1.py with the appropriate arguments (python train_avcnet_1.py -d ./imag_1 -m avcnet_v5.model -p ./avcnet_v5.png). 3 files will be generated: a model file, avcnet_v5.model; a graphic file, avcnet_v5.png, showing the learning/error curves and a best model file, avcnet_best_1.hdf5.
 # testing
 To test the trained neural network run:
-* python avc_video_1.py -v ./IA_video.avi     for testing on streaming video
-* test_avcnet_1.py -m ./avcnet_best_1.hdf5 -i ./examp/mccb_5.jpg -s ./pics/mccb_5.jpg    in case of images
+* python avc_video_1.py -v ./IA_video.avi for testing on streaming video
+* test_avcnet_1.py -m ./avcnet_best_1.hdf5 -i ./examp/mccb_5.jpg -s ./pics/mccb_5.jpg in case of images
 
 The test video is made using _VSDC free video editor_.
