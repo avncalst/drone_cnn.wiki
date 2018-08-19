@@ -26,4 +26,4 @@ The test video is made using _VSDC free video editor_.
 * [CNN for obstacle avoidance - DIY blog](https://diydrones.com/profiles/blogs/convolutional-neural-network-2-for-advoiding-obstacles)
 
 # references
-The CNN part of the code is inspired on the work of Adrian Rosebrock, [Adrian Rosebrock site](https://www.pyimagesearch.com/author/adrian/)
+The CNN part of the code is inspired on the work of Adrian Rosebrock at [Pyimagesearch](https://www.pyimagesearch.com/author/adrian/)
