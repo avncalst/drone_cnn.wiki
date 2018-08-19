@@ -17,4 +17,5 @@ To train the neural network, open a terminal and run train_avcnet1.py with the a
 To test the trained neural network run:
 * python avc_video_1.py -v ./IA_video.avi for testing on streaming video
 * test_avcnet_1.py -m ./avcnet_best_1.hdf5 -i ./examp/mccb_5.jpg -s ./pics/mccb_5.jpg in case of images
+
 The test video is made using _VSDC free video editor_.
