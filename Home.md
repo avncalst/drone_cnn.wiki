@@ -4,7 +4,7 @@ The purpose of this project is to develop a light weight convolutional neural ne
 
 The development of the neural network is done in Python using a Virtual Machine environment on Windows running Ubuntu 14.04 LTS. The appropriate CNN files are located in the _avcNet_ folder. The compiled CNN file is included in a dedicated _loiter_avoidance_ file on the drone companion computer RPi3 using dronekit for communication with the drone flight controller. File to be found in the _rpi3_ folder. 
 
-Prerequisites: Python 2.7, Keras + Tensorflow, Opencv 3.3, Dronekit, Ardupilot-PX4 
+Prerequisites: Python 2.7, Keras + Tensorflow, Opencv 3.3, Dronekit, Ardupilot-PX4, Pi-cam 
 # images
 For training the neural network 4 categories of images are used: _fly_, _stop_, _left_, _right_. _Left_ means the drone shifts to the left to avoid the obstacle. Similar in case of _right_ images. On _stop_ the drone will land, while in case of _fly_ images the drone will continue to fly.
 
@@ -19,3 +19,5 @@ To test the trained neural network run:
 * test_avcnet_1.py -m ./avcnet_best_1.hdf5 -i ./examp/mccb_5.jpg -s ./pics/mccb_5.jpg in case of images
 
 The test video is made using _VSDC free video editor_.
+# videos
+* [artificial intelligence for object avoidance -YouTube](https://www.youtube.com/watch?v=9Z6IwYKWYtY&feature=youtu.be)
