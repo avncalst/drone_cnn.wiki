@@ -15,7 +15,7 @@ To resize/convert the captured images, _FastStone_ image viewer is used. Select 
 # training
 To train the neural network, open a terminal and run _train_avcnet_2.py_ with the appropriate arguments (python train_avcnet_2.py -d ./imag_1 -m avcnet_v8.model -p ./avcnet_v8.png). 3 files will be generated: a model file, avcnet_v8.model; a graphic file, avcnet_v8.png, showing the learning/error curves and a best model file, avcnet_best_8.hdf5.
 
-The avcnet_best_8.hdf5-file can be converted to tensorflow tf_model_cv.pb-file using the python k2tf.py script. This pb-file can be used with the DNN module of OpenCV for inference, either with Intel's neural computing stick either using OpenCV's backend (see 
+The avcnet_best_8.hdf5-file can be converted to a tensorflow tf_model_cv.pb-file using the python k2tf.py script. This pb-file can be used with the DNN module of OpenCV for inference, either with Intel's neural computing stick either using OpenCV's backend (see loiter_avoid.py).
 
 # testing
 To test the trained neural network run:
