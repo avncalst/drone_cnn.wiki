@@ -20,12 +20,15 @@ To test the trained neural network run:
 * test_avcnet_1.py -m ./avcnet_best_1.hdf5 -i ./examp/mccb_5.jpg -s ./pics/mccb_5.jpg in case of images
 
 The test video, IA_video.avi at _avcNet_, is made using _VSDC free video editor_.
-To run the CNN application on RPi3, install dronekit, Keras + tensorflow, opencv 3.3 on RPi3 and copy the file loiter_avoid_1.py + avcnet_best_1.hdf5. 
+To run the CNN application on RPi3, install dronekit, Keras + tensorflow, opencv 4.1 on RPi3 and copy the file loiter_avoid.py + avcnet_best_8.hdf5. 
 # videos
 * [artificial intelligence for object avoidance - YouTube](https://www.youtube.com/watch?v=9Z6IwYKWYtY&feature=youtu.be)
 * [artificial intelligence for object avoidance - DIY blog](https://diydrones.com/profiles/blogs/obstacle-avoidance-using-a-convolution-neural-network) 
 * [CNN for obstacle avoidance - YouTube](https://www.youtube.com/watch?v=LY7nqEQ_kP0&feature=youtu.be)
 * [CNN for obstacle avoidance - DIY blog](https://diydrones.com/profiles/blogs/convolutional-neural-network-2-for-advoiding-obstacles)
+* [cnn for drone object avoidance - YouTube](https://www.youtube.com/watch?v=4cZXD8kSYtw)
+* [improved inference speed on rpi3 using Intel's NCS1 - DIY blog](https://diydrones.com/profiles/blogs/improved-inference-speed-on-rpi3-using-intel-s-ncs1)
+
 
 # references
 The CNN part of the code is inspired on the work of Adrian Rosebrock at [PyImageSearch](https://www.pyimagesearch.com/author/adrian/)
