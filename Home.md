@@ -28,6 +28,8 @@ To run the CNN application on RPi3, install dronekit, Keras + tensorflow, opencv
 # obstacle avoidance
 A python script for obstacle avoidance, _loiter_avoid.py_, is included in folder rpi3. The script uses multi-threading. Thread1 takes care of AI image processing yielding fly or avoid state. The basic avoidance algorithm is shown in figure 1.
 ![figure 1: basic avoidance algorithm](https://github.com/avncalst/drone_cnn/blob/master/images/thread1.png)
+The sliding of the drone to left, right or landing is handled by thread2. A brief flowchart is shown in figure 2.
+
 
 # videos
 * [artificial intelligence for object avoidance - YouTube](https://www.youtube.com/watch?v=9Z6IwYKWYtY&feature=youtu.be)
