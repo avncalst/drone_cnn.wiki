@@ -24,6 +24,11 @@ To test the trained neural network run:
 
 The test video, IA_video.avi at _avcNet_, is made using _VSDC free video editor_.
 To run the CNN application on RPi3, install dronekit, Keras + tensorflow, opencv 4.1 on RPi3 and copy the file loiter_avoid.py + avcnet_best_8.hdf5 and tf-model_cv.pb. 
+
+# obstacle avoidance
+A python script for obstacle avoidance, _loiter_avoid.py_, is included in folder rpi3. The script uses multi-threading. Thread1 takes care of AI image processing yielding fly or avoid state. The basic avoidance algorithm is shown in figure 1.
+![figure 1: basic avoidance algorithm](https://github.com/avncalst/drone_cnn/blob/master/images/thread1.png)
+
 # videos
 * [artificial intelligence for object avoidance - YouTube](https://www.youtube.com/watch?v=9Z6IwYKWYtY&feature=youtu.be)
 * [artificial intelligence for object avoidance - DIY blog](https://diydrones.com/profiles/blogs/obstacle-avoidance-using-a-convolution-neural-network) 
