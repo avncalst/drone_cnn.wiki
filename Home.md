@@ -1,29 +1,37 @@
 _Welcome to the drone_cnn wiki!_
 
 # baseline
-The purpose of this project is to develop a light weight convolutional neural network (CNN) that runs in real time on a Raspberry Pi 3 (RPi3) to avoid obstacles. 
+The purpose of this project is to develop a light weight convolutional neural network (CNN) that runs in real time on a Raspberry Pi 3 (RPi3) to avoid obstacles.
 
-The development of the neural network is done in Python using a Virtual Machine environment on Windows running Ubuntu 14.04 LTS. The appropriate CNN files are located in the _avcNet_ folder. The compiled CNN file is included in a dedicated _loiter_avoidance_ file on the drone companion computer RPi3 using dronekit for communication with the drone flight controller. File to be found in the _rpi3_ folder. 
+This Wiki describes two approaches: a first approach traditional development a small cnn, and a second approach using the donkeycar environment.
 
-Prerequisites: Python 2.7 or 3.5, Keras + Tensorflow, Opencv 4.1, Dronekit, Ardupilot-PX4, Pi-cam 
-# images
+Prerequisites: Python (version>3.5), Keras + Tensorflow, Opencv 4.1, Dronekit, Ardupilot-PX4, Pi-cam, Donkeycar
+
+# first approach
+The development of the neural network is done in Python using either a Virtual Machine environment on Windows running Ubuntu 18.04 LTS, or Windows 10 running Python. The appropriate CNN files are located in the _avcNet_ folder. The compiled CNN file is included in a dedicated _loiter_avoidance_ file on the drone companion computer RPi3 using dronekit for communication with the drone flight controller. File to be found in the _rpi3_ folder. 
+
+ 
+## images
 For training the neural network 4 categories of images are used: _fly_, _stop_, _left_, _right_. _Left_ means the drone shifts to the left to avoid the obstacle. Similar in case of _right_ images. On _stop_ the drone will land, while in case of _fly_ images the drone will continue to fly.
 
 The images are collected from video streams using the _VLC_ media player. In the _Tools_ tab, choose _preferences_ and check _show settings all_. Go to _video_, select _Filters_ and check _Scene video filter_. Properties of the _Scene filter_ can be set by scrolling down at the _Filters_ tab and select _Scene filter_. Playing a video will result in sequences of captured images. 
 
 To resize/convert the captured images, _FastStone_ image viewer is used. Select the _extra_ tab and convert selected images (F3). The resized images are copied to the different sub folders _fly_, _stop_, _left_ and _right_ at _imag1_ folder
-# training
-To train the neural network, open a terminal and run _train_avcnet_2.py_ with the appropriate arguments (_python train_avcnet_2.py -d ./imag_1 -m avcnet_v8.model -p ./avcnet_v8.png_). A number of files will be generated: a model file, avcnet_v8.model; a graphic file, avcnet_v8.png, showing the learning/error curves and a best model file, avcnet_best_8.hdf5.
+## training
+To train the neural network, open a terminal and run _train_avcnet_2.py_ with the appropriate arguments (_python train_avcnet_2.py -d ./imag_1 -m avcnet_v8.model -p ./avcnet_v8.png_). _train_avcnet_tf.py_ has to be chosen if the tensorflow.keras (tf.keras module) is used for training. A number of files will be generated: a model file, avcnet_v8.model; a graphic file, avcnet_v8.png, showing the learning/error curves and a best model file, avcnet_best_8.hdf5.
 
 The avcnet_best_8.hdf5-file can be converted to a tensorflow tf_model_cv.pb-file using the python k2tf.py script. This pb-file can be used with the DNN module of OpenCV for inference, either with Intel's neural computing stick either using OpenCV's backend (see loiter_avoid.py).
 
-# testing
+## testing
 To test the trained neural network run:
 * python avc_video_1.py -v ./IA_video.avi for testing streaming video
 * test_avcnet_1.py -m ./avcnet_best_8.hdf5 -i ./examp/mccb_5.jpg -s ./pics/mccb_5.jpg in case of images
 
 The test video, IA_video.avi at _avcNet_, is made using _VSDC free video editor_.
 To run the CNN application on RPi3, install dronekit, Keras + tensorflow, opencv 4.1 on RPi3 and copy the file loiter_avoid.py + avcnet_best_8.hdf5 and tf-model_cv.pb. 
+
+# second approach
+In order to use the donkeycar environment for our ardupilot application, a number of files have to be replaced/added in the original donkeycar installation ([installation docs donkeycar](http://docs.donkeycar.com/)). The added/replaced files can be found in the folder _donkeycar_. The advantage of using donkeycar is the gathering of training images. The pc installed version of donkeycar is used for training purposes while the RPi3 version on the drone companion computer is primarily used for images. One has to select _ARDUPILOT = TRUE_ and set _arducopter = TRUE_ in the _ardupilot.py_ file on the RPi3. Flying the copter and using a 3-way switch (_fly, avoid, stop_) combined with the roll stick on the radio, captured images are labeled: _fly, left, right and stop_ similar to the first approach. The captured images are found in the donkeycar-mycar data folder on the RPi3. 
 
 # obstacle avoidance
 A python script for obstacle avoidance, _loiter_avoid.py_, is included in folder rpi3. The script uses multi-threading. Thread1 takes care of AI image processing yielding fly or avoid state. The basic avoidance algorithm is shown in figure 1.
