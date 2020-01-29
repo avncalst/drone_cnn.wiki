@@ -34,15 +34,15 @@ To run the CNN application on RPi3, install dronekit, Keras + tensorflow, opencv
 In order to use the donkeycar environment for our ardupilot application, a number of files have to be replaced/added in the original donkeycar installation ([installation docs donkeycar](http://docs.donkeycar.com/)). The added/replaced files can be found in the folder _donkeycar_. The advantage of using donkeycar is the gathering of training images. 
 
 ### images
-The pc installed version of donkeycar is used for training purposes while the RPi3 version on the drone companion computer is primarily used for images. One has to select _ARDUPILOT = TRUE_ (_myconfig.py_)and set _arducopter = TRUE_ in the _ardupilot.py_ file on the RPi3. Flying the copter and using a 3-way switch (_fly, avoid, stop_) combined with the roll stick on the radio, captured images are labeled: _fly, left, right and stop_ similar to the first approach. The captured images are found in the donkeycar-mycar data folder on the RPi3. The data has to be transferred to the pc for training. 
+The pc installed version of donkeycar is used for training purposes while the RPi3 version on the drone companion computer is primarily used for images. One has to select _ARDUPILOT = TRUE_ (_myconfig.py_) and set _arducopter = TRUE_ in the _ardupilot.py_ file on the RPi3. Flying the copter and using a 3-way switch (_fly, avoid, stop_) combined with the roll stick on the radio, yield captured images labeled: _fly, left, right and stop_ similar to the first approach. The captured images are found in the donkeycar-mycar data folder on the RPi3. The data has to be transferred to the pc for training. 
 
 One can also add photos in the appropriate _tub format_ from sorted photos of approach 1, by running _phot2tub.py_.
 
 ### training
-In order to train the categorical cnn the _default_avcnetCV_ model, similar to the model of approach 1, is added to the _keras.py_ file. In the pc _myconfig.py_ select _DEFAULT_MODEL_TYPE = 'copter'_ and _BATCH_SIZE = 64_ and run the training command: _python manage.py train --model=./mycar/models/avcnet.h5 --aug _. Using the k2tf.py script one can convert the h5-file to a pb-file.
+In order to train the categorical cnn the _default_avcnetCV_ model, similar to the model of approach 1, is added to the _keras.py_ file. In the pc _myconfig.py_ select _DEFAULT_MODEL_TYPE = 'copter'_ and _BATCH_SIZE = 64_ and run the training command: `python manage.py train --model=./mycar/models/avcnet.h5 --aug`. Using the k2tf.py script one can convert the h5-file to a pb-file.
 
 ### testing
-See approach 1.It has to be remarked that the _default_avcnetCV_ model outperforms the categorical model of donkeycar. More parameters to train.
+See approach 1. It has to be remarked that the _default_avcnetCV_ model outperforms the categorical model of donkeycar. More parameters to train.
  
 
 # obstacle avoidance
