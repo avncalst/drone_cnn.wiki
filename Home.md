@@ -34,9 +34,9 @@ To run the CNN application on RPi3, install dronekit, Keras + tensorflow, opencv
 In order to use the donkeycar environment for our ardupilot application, a number of files have to be replaced/added in the original donkeycar installation ([installation docs donkeycar](http://docs.donkeycar.com/)). The added/replaced files can be found in the folder _donkeycar_. The advantage of using donkeycar is the gathering of training images. 
 
 ### images
-The pc installed version of donkeycar is used for training purposes while the RPi3 version on the drone companion computer is primarily used for images. One has to select _ARDUPILOT = TRUE_ (_myconfig.py_) and set _arducopter = TRUE_ in the _ardupilot.py_ file on the RPi3. Flying the copter and using a 3-way switch (_fly, avoid, stop_) combined with the roll stick on the radio, yield captured images labeled: _fly, left, right and stop_ similar to the first approach. The captured images are found in the donkeycar-mycar data folder on the RPi3. The data has to be transferred to the pc for training. 
+The pc installed version of donkeycar is used for training purposes. The RPi3 version on the drone companion computer operates in 2 modes: rover (similar to the original donkeycar) or copter. Modes to be selected in the _ardupilot.py_ file by setting _arducopter = TRUE_ in case of copter mode or _FALSE_ if rover mode is desired. This copter mode is primarily used for capturing images. Remark that one has to select _ARDUPILOT = TRUE_ in _myconfig.py_. Flying the copter and using a 3-way switch (_fly, avoid, stop_) combined with the roll stick on the radio, yield captured images labeled: _fly, left, right and stop_ similar to the first approach. This is achieved by only using the _steering label_ with values -0.9 in case of _fly_, -0.3 in case of _left_, 0.3 in case of _right_ and 0.9 in case of _stop_ (the _throttle label_ is not used).The captured images are found in the donkeycar-mycar data folder on the RPi3 using the appropriate _tub format_ of donkeycar. Once capturing is finished the data has to be transferred to the pc for training. 
 
-One can also add photos in the appropriate _tub format_ from sorted photos of approach 1, by running _phot2tub.py_. The captured images can be visualized using _tubclean_, shown in figure 1.
+One can also add photos in the appropriate _tub format_ from sorted photos of approach 1, by running _phot2tub.py_. The captured images can be visualized using _tubclean_ (see donkeycar docs), shown in figure 1.
 
 ![figure 1: tubclean visualization](https://github.com/avncalst/drone_cnn/blob/master/images/tubclean.png)
 *Fig. 1: tubclean visualization*
@@ -46,7 +46,7 @@ One can also add photos in the appropriate _tub format_ from sorted photos of ap
 In order to train the categorical cnn the _default_avcnetCV_ model, similar to the model of approach 1, is added to the _keras.py_ file. In the pc _myconfig.py_ select _DEFAULT_MODEL_TYPE = 'copter'_ and _BATCH_SIZE = 64_ and run the training command: `python manage.py train --model=./mycar/models/avcnet.h5 --aug`. Using the k2tf.py script one can convert the h5-file to a pb-file.
 
 ### testing
-See approach 1. It has to be remarked that the _default_avcnetCV_ model outperforms the categorical model of donkeycar. More parameters to train.
+See approach 1. It has to be remarked that the _default_avcnetCV_ model performs far better than the embedded categorical model of donkeycar. Probably due to more parameters to train.
  
 
 # obstacle avoidance
