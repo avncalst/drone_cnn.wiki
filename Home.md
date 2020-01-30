@@ -37,7 +37,10 @@ In order to use the donkeycar environment for our ardupilot application, a numbe
 The pc installed version of donkeycar is used for training purposes while the RPi3 version on the drone companion computer is primarily used for images. One has to select _ARDUPILOT = TRUE_ (_myconfig.py_) and set _arducopter = TRUE_ in the _ardupilot.py_ file on the RPi3. Flying the copter and using a 3-way switch (_fly, avoid, stop_) combined with the roll stick on the radio, yield captured images labeled: _fly, left, right and stop_ similar to the first approach. The captured images are found in the donkeycar-mycar data folder on the RPi3. The data has to be transferred to the pc for training. 
 
 One can also add photos in the appropriate _tub format_ from sorted photos of approach 1, by running _phot2tub.py_. The captured images can be visualized using _tubclean_, shown in figure 1.
+
 ![figure 1: tubclean visualization](https://github.com/avncalst/drone_cnn/blob/master/images/tubclean.png)
+*Fig. 1: tubclean visualization*
+
 
 ### training
 In order to train the categorical cnn the _default_avcnetCV_ model, similar to the model of approach 1, is added to the _keras.py_ file. In the pc _myconfig.py_ select _DEFAULT_MODEL_TYPE = 'copter'_ and _BATCH_SIZE = 64_ and run the training command: `python manage.py train --model=./mycar/models/avcnet.h5 --aug`. Using the k2tf.py script one can convert the h5-file to a pb-file.
@@ -48,9 +51,14 @@ See approach 1. It has to be remarked that the _default_avcnetCV_ model outperfo
 
 # obstacle avoidance
 A python script for obstacle avoidance, _loiter_avoid.py_, is included in folder rpi3. The script uses multi-threading. Thread1 takes care of AI image processing yielding fly or avoid state. The basic avoidance algorithm is shown in figure 2.
+
 ![figure 2: basic avoidance algorithm](https://github.com/avncalst/drone_cnn/blob/master/images/thread1.png)
+*Fig. 2: basic avoidance algorithm*
+
 The sliding of the drone to left, right or landing is handled by thread2. A brief flowchart of thread 2 is shown in figure 3.
+
 ![figure 3: drone sliding](https://github.com/avncalst/drone_cnn/blob/master/images/thread2.png)
+*Fig. 3: drone sliding*
 
 # videos
 * [artificial intelligence for object avoidance - YouTube](https://www.youtube.com/watch?v=9Z6IwYKWYtY&feature=youtu.be)
