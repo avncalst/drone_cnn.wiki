@@ -24,8 +24,8 @@ The avcnet_best_8.hdf5-file can be converted to a tensorflow tf_model_cv.pb-file
 
 ### testing
 To test the trained neural network run:
-* python avc_video_1.py -v ./IA_video.avi for testing streaming video
-* test_avcnet_1.py -m ./avcnet_best_8.hdf5 -i ./examp/mccb_5.jpg -s ./pics/mccb_5.jpg in case of images
+* `python avc_video_1.py -v ./IA_video.avi` for testing streaming video
+* `test_avcnet_1.py -m ./avcnet_best_8.hdf5 -i ./examp/mccb_5.jpg -s ./pics/mccb_5.jpg` in case of images
 
 The test video, IA_video.avi at _avcNet_, is made using _VSDC free video editor_.
 To run the CNN application on RPi3, install dronekit, Keras + tensorflow, opencv 4.1 on RPi3 and copy the file loiter_avoid.py + avcnet_best_8.hdf5 and tf-model_cv.pb. 
@@ -34,7 +34,7 @@ To run the CNN application on RPi3, install dronekit, Keras + tensorflow, opencv
 In order to use the donkeycar environment for our ardupilot application, a number of files have to be replaced/added in the original donkeycar installation ([installation docs donkeycar](http://docs.donkeycar.com/)). The added/replaced files can be found in the folder _donkeycar_. The advantage of using donkeycar is the gathering of training images. 
 
 ### images
-The pc installed version of donkeycar is used for training purposes. The RPi3 version on the drone companion computer operates in 2 modes: rover (similar to the original donkeycar) or copter. Modes to be selected in the _ardupilot.py_ file by setting _arducopter = TRUE_ in case of copter mode or _FALSE_ if rover mode is desired. This copter mode is primarily used for capturing images. Remark that one has to select _ARDUPILOT = TRUE_ in _myconfig.py_. Flying the copter and using a 3-way switch (_fly, avoid, stop_) combined with the roll stick on the radio, yield captured images labeled: _fly, left, right and stop_ similar to the first approach. This is achieved by only using the _steering label_ with values -0.9 in case of _fly_, -0.3 in case of _left_, 0.3 in case of _right_ and 0.9 in case of _stop_ (the _throttle label_ is not used).The captured images are found in the donkeycar-mycar data folder on the RPi3 using the appropriate _tub format_ of donkeycar. Once capturing is finished the data has to be transferred to the pc for training. 
+The pc installed version of donkeycar is used for training purposes. The RPi3 version on the drone companion computer operates in 2 modes: rover (similar to the original donkeycar) or copter. Modes to be selected in the _ardupilot.py_ file by setting _arducopter = TRUE_ in case of copter mode or _FALSE_ if rover mode is desired. This copter mode is primarily used for capturing images. Remark that one has also to select _ARDUPILOT = TRUE_ in _myconfig.py_. Flying the copter and using a 3-way switch (_fly, avoid, stop_) combined with the roll stick on the radio, yield captured images labeled: _fly, left, right and stop_ similar to the first approach. This is achieved by only using the _steering label_ with values -0.9 in case of _fly_, -0.3 in case of _left_, 0.3 in case of _right_ and 0.9 in case of _stop_ (the _throttle label_ is not used).The captured images are found in the donkeycar-mycar data folder on the RPi3 using the appropriate _tub format_ of donkeycar. Once capturing is finished the data has to be transferred to the pc for training. 
 
 One can also add photos in the appropriate _tub format_ from sorted photos of approach 1, by running _phot2tub.py_. The captured images can be visualized using _tubclean_ (see donkeycar docs), shown in figure 1.
 
