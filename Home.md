@@ -43,7 +43,7 @@ One can also add photos in the appropriate _tub format_ from sorted photos of ap
 
 
 ### training
-In order to train the categorical cnn the _default_avcnetCV_ model, similar to the model of approach 1, is added to the _keras.py_ file. In the pc _myconfig.py_ select _DEFAULT_MODEL_TYPE = 'copter'_ and _BATCH_SIZE = 64_ and run the training command: 
+In order to train the categorical cnn the _default_avcnetCV_ model, similar to the model of approach 1, is added to the _keras.py_ file. In the pc _myconfig.py_ select _DEFAULT_MODEL_TYPE = 'copter'_, _IMAGE_W = 64, IMAGE_H = 64_ and _BATCH_SIZE = 64_ and run the training command: 
 
 `python manage.py train --model=./mycar/models/avcnet.h5 --aug`.
  
