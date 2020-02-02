@@ -50,7 +50,10 @@ In order to train the categorical cnn the _default_avcnetCV_ model, similar to t
 Using the k2tf.py script one can convert the h5-file to a pb-file.
 
 ### testing
-See approach 1. It has to be remarked that the _default_avcnetCV_ model performs far better than the embedded categorical model of donkeycar. Probably due to more parameters to train.
+See approach 1. It has to be remarked that the _default_avcnetCV_ model performs better than the embedded categorical model of donkeycar. Probably due to more parameters to train.
+
+**remark**:
+If one uses the donkeycar environment, the captured RGB images are converted to BGR images during training. This has to be taken into account during the inference phase, because the cnn network is trained with BGR images.
  
 
 # obstacle avoidance
