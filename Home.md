@@ -1,14 +1,14 @@
 _Welcome to the drone_cnn wiki!_
 
 # baseline
-The purpose of this project is to develop a light weight convolutional neural network (CNN) that runs in real time on a Raspberry Pi 3 (RPi3) to avoid obstacles.
+The purpose of this project is to develop a light-weight convolutional neural network (CNN) that runs in real time on a Raspberry Pi 3 (RPi3) to avoid obstacles.
 
 This Wiki describes two approaches: a first approach describing the development of a small cnn, and a second approach using the donkeycar environment.
 
 Prerequisites: Python (version>3.5), Keras + Tensorflow, Opencv 4.1, Dronekit, Ardupilot-PX4, Pi-cam, Donkeycar
 
 # first approach
-The development of the neural network is done in Python using either a Virtual Machine environment on Windows running Ubuntu 18.04 LTS, or Windows 10 running Python. The appropriate CNN files are located in the _avcNet_ folder. The compiled CNN file is included in a dedicated _loiter_avoidance_ file on the drone companion computer RPi3 using dronekit for communication with the drone flight controller. File to be found in the _rpi3_ folder. 
+The development of the neural network is done in Python using either a Virtual Machine environment on Windows running Ubuntu 18.04 LTS, or Windows 10 running Python. The appropriate CNN files are located in the _avcNet_ folder. The compiled CNN file is included in a dedicated _loiter_avoidance_ file on the drone companion computer RPi3. Dronekit is used to communicate with the drone flight controller. Files to be found in the _rpi3_ folder. 
 
  
 ### images
@@ -17,6 +17,7 @@ For training the neural network 4 categories of images are used: _fly_, _stop_, 
 The images are collected from video streams using the _VLC_ media player. In the _Tools_ tab, choose _preferences_ and check _show settings all_. Go to _video_, select _Filters_ and check _Scene video filter_. Properties of the _Scene filter_ can be set by scrolling down at the _Filters_ tab and select _Scene filter_. Playing a video will result in sequences of captured images. 
 
 To resize/convert the captured images, _FastStone_ image viewer is used. Select the _extra_ tab and convert selected images (F3). The resized images are copied to the different sub folders _fly_, _stop_, _left_ and _right_ at _imag1_ folder
+
 ### training
 To train the neural network, open a terminal and run _train_avcnet_2.py_ with the appropriate arguments (`python train_avcnet_2.py -d ./imag_1 -m avcnet_v8.model -p ./avcnet_v8.png`). _train_avcnet_tf.py_ has to be chosen if the tensorflow.keras (tf.keras module) is used for training. A number of files will be generated: a model file, avcnet_v8.model; a graphic file, avcnet_v8.png, showing the learning/error curves and a best model file, avcnet_best_8.hdf5.
 
@@ -36,7 +37,7 @@ In order to use the donkeycar environment for our ardupilot application, a numbe
 ### images
 The pc installed version of donkeycar is used for training purposes. The RPi3 version on the drone companion computer operates in 2 modes: rover (similar to the original donkeycar) or copter. Modes to be selected in the _ardupilot.py_ file by setting _arducopter = TRUE_ in case of copter mode or _FALSE_ if rover mode is desired. In this WiKi the focus is on the copter mode. This copter mode is primarily used for capturing images. Remark that one has also to select _ARDUPILOT = TRUE_ in _myconfig.py_. Flying the copter and using a 3-way switch (_fly, avoid, stop_) combined with the roll stick on the radio, yield captured images labeled: _fly, left, right and stop_ similar to the first approach. This is achieved by only using the _steering label_ in the _record.json_ files with values -0.9 in case of _fly_, -0.3 in case of _left_, 0.3 in case of _right_ and 0.9 in case of _stop_ (the _throttle label_ is not used). The captured images are found in the _donkeycar-mycar data_ folder on the RPi3 using the appropriate _tub format_ of donkeycar. Once capturing is finished the data has to be transferred to the pc for training. 
 
-One can also add photos in the appropriate _tub format_ from sorted photos of approach 1, by running _phot2tub.py_. The captured images can be visualized using _tubclean_ (see donkeycar docs), shown in figure 1.
+One can also add photos in the appropriate _tub format_ from sorted photos of approach 1, by running _phot2tub.py_. The captured images can be visualized/edited using _tubclean_ (see donkeycar docs), shown in figure 1.
 
 ![figure 1: tubclean visualization](https://github.com/avncalst/drone_cnn/blob/master/images/tubclean.png)
 *Fig. 1: tubclean visualization*
