@@ -88,6 +88,15 @@ By running this script SITL starts. Using the _out_ option enables to connect a 
 
 ### ArduPilot ROS-GAZEBO
 
+The ROS-GAZEBO is launched  by the shebang script located in the _src_ folder of the _pilot_ package:
+
+`bash ros_iris.sh`
+
+In figure 4 the ROS-GAZEBO Ardupilot is shown.
+![figure 4: gazebo](https://github.com/avncalst/drone_cnn/blob/master/images/default_gzclient_camera.jpg)
+*Fig. 4: gazebo image*
+
+### Links
 
 * [artificial intelligence for object avoidance - YouTube](https://www.youtube.com/watch?v=9Z6IwYKWYtY&feature=youtu.be)
 * [artificial intelligence for object avoidance - DIY blog](https://diydrones.com/profiles/blogs/obstacle-avoidance-using-a-convolution-neural-network) 
