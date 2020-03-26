@@ -1,13 +1,17 @@
-_Welcome to the drone_cnn wiki!_
+_Welcome to the drone_cnn Wiki!_
 
 # baseline
-The purpose of this project is to develop a light-weight convolutional neural network (CNN) that runs in real time on a Raspberry Pi 3 (RPi3) to avoid obstacles.
+The purpose of this project is to develop a light-weight convolutional neural network (CNN) that runs in real time on a Raspberry Pi 3 (RPi3) to avoid obstacles. Additionally a ROS paragraph is included for ArduCopter SITL simulation.
 
-This Wiki describes two approaches: a first approach describing the development of a small cnn, and a second approach using the donkeycar environment.
+This Wiki describes two CNN approaches: a first approach describing the development of a small cnn, and a second approach using the donkeycar environment.
 
-Prerequisites: Python (version>3.5), Keras + Tensorflow, Opencv 4.1, Dronekit, Ardupilot-PX4, Pi-cam, Donkeycar
+Prerequisites: 
+### CNN: 
+Python (version>3.5), Keras + Tensorflow, Opencv 4.1, Dronekit, Ardupilot-PX4, Pi-cam, Donkeycar
+### SITL:
+Python (version>2.7), ROS Melodic, Gazebo 9, Ardupilot Gazebo plugin
 
-# first approach
+# first cnn approach
 The development of the neural network is done in Python using either a Virtual Machine environment on Windows running Ubuntu 18.04 LTS, or Windows 10 running Python. The appropriate CNN files are located in the _avcNet_ folder. The compiled CNN file is included in a dedicated _loiter_avoidance_ file on the drone companion computer RPi3. Dronekit is used to communicate with the drone flight controller. Files to be found in the _rpi3_ folder. 
 
  
