@@ -76,12 +76,19 @@ The sliding of the drone to left, right or landing is handled by thread2. A brie
 # ROS-GAZEBO SITL
 ### added/modified files
 A _gimbal_ros_cam_ folder (comprising a _meshes_ folder, a _model.config_ and a _model.sdf_ file) is added to replace the ArduPilot built-in camera with a _ros_cam_ camera. Next the modified folder _models_ contains the _iris_with_ardupilot_ and _iris_with_standoffs_ folders. _pilot_ is a ROS custom subscriber package, containing several folders and files. F.i. the _launch_ folder contains the _iris_world.launch_ file, launched by the _ros_iris.sh_ script. While the _autopilot.py_ rospy subscriber script is located in the _src_ folder. The callback function of the python script reads the copter camera images and runs the artificial intelligence avoiding script. In the _worlds_ folder one has the customized _iris_arducopter_runway.world_: blue sky, runway deleted and a walking human added.
-### ArduPilot SITL
-A simple shebang script is located in the _ArduCopter_ folder;
-`#!/usr/bin/env bash
-../Tools/autotest/sim_vehicle.py -f gazebo-iris --console -L MCCB --map --out 192.168.1.13:15440`
 
-# videos
+### ArduPilot SITL
+A simple shebang script is located in the _ArduCopter_ folder:
+
+`#!/usr/bin/env bash`
+
+`../Tools/autotest/sim_vehicle.py -f gazebo-iris --console -L MCCB --map --out 192.168.1.13:15440`
+
+By running this script SITL starts. Using the _out_ option enables to connect a windows pc with Mission Planner.
+
+### ArduPilot ROS-GAZEBO
+
+
 * [artificial intelligence for object avoidance - YouTube](https://www.youtube.com/watch?v=9Z6IwYKWYtY&feature=youtu.be)
 * [artificial intelligence for object avoidance - DIY blog](https://diydrones.com/profiles/blogs/obstacle-avoidance-using-a-convolution-neural-network) 
 * [CNN for obstacle avoidance - YouTube](https://www.youtube.com/watch?v=LY7nqEQ_kP0&feature=youtu.be)
