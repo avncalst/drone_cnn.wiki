@@ -75,7 +75,7 @@ The sliding of the drone to left, right or landing is handled by thread2. A brie
 
 # ROS-GAZEBO SITL
 ### added/modified files
-A _gimbal_rosc_cam_ folder (comprising a _meshes_ folder, _model.config_, _model.sdf_) is added to replace the ArduPilot built-in camera with a _ros_cam_ camera
+A _gimbal_ros_cam_ folder (comprising a _meshes_ folder, a _model.config_ and a _model.sdf_ file) is added to replace the ArduPilot built-in camera with a _ros_cam_ camera. Next the modified folder _models_ contains the _iris_with_ardupilot_ and _iris_with_standoffs_ folders._pilot_ is a ROS custom subscriber package, containing several folders and files. 
 
 # videos
 * [artificial intelligence for object avoidance - YouTube](https://www.youtube.com/watch?v=9Z6IwYKWYtY&feature=youtu.be)
