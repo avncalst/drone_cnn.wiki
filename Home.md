@@ -5,10 +5,11 @@ The purpose of this project is to develop a light-weight convolutional neural ne
 
 This Wiki describes two CNN approaches: a first approach describing the development of a small cnn, and a second approach using the donkeycar environment.
 
-Prerequisites: 
-### CNN: 
+### Prerequisites: 
+CNN: 
 Python (version>3.5), Keras + Tensorflow, Opencv 4.1, Dronekit, Ardupilot-PX4, Pi-cam, Donkeycar
-### SITL:
+
+SITL:
 Python (version>2.7), ROS Melodic, Gazebo 9, Ardupilot Gazebo plugin
 
 # first cnn approach
