@@ -92,7 +92,7 @@ The ROS-GAZEBO is launched  by the shebang script located in the _src_ folder of
 
 `bash ros_iris.sh`
 
-In figure 4 the ROS-GAZEBO Ardupilot is shown.
+In figure 4 a ROS-GAZEBO Ardupilot image is shown.
 ![figure 4: gazebo](https://github.com/avncalst/drone_cnn/blob/master/images/default_gzclient_camera.jpg)
 *Fig. 4: gazebo image*
 
