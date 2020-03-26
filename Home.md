@@ -109,7 +109,13 @@ In figure 4 a ROS-GAZEBO Ardupilot image is shown.
 
 # references
 *The CNN part of the code is inspired on the work of Adrian Rosebrock at [PyImageSearch](https://www.pyimagesearch.com/author/adrian/)
-*Ardupilot
-*Donkeycar
-*ROS
-*GAZEBO
+
+*[Ardupilot](https://ardupilot.org/)
+
+*[Donkeycar](https://www.donkeycar.com/)
+
+*[ROS](https://www.ros.org/)
+
+*[GAZEBO](http://gazebosim.org/)
+
+*ROS tutorials from [tiziano fiorenzani](https://github.com/tizianofiorenzani/ros_tutorials)
