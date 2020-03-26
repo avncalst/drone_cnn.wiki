@@ -1,7 +1,7 @@
 _Welcome to the drone_cnn Wiki!_
 
 # baseline
-The purpose of this project is to develop a light-weight convolutional neural network (CNN) that runs in real time on a Raspberry Pi 3 (RPi3) to avoid obstacles. Additionally a ROS paragraph is included for ArduCopter SITL simulation.
+The purpose of this project is to develop a light-weight convolutional neural network (CNN) that runs in real time on a Raspberry Pi 3 (RPi3) to avoid obstacles. Additionally a ROS paragraph is included for ArduCopter SITL-CNN simulation.
 
 This Wiki describes two CNN approaches: a first approach describing the development of a small cnn, and a second approach using the donkeycar environment.
 
@@ -36,7 +36,7 @@ To test the trained neural network run:
 The test video, IA_video.avi at _avcNet_, is made using _VSDC free video editor_.
 To run the CNN application on RPi3, install dronekit, Keras + tensorflow, opencv 4.1 on RPi3 and copy the file loiter_avoid.py + avcnet_best_8.hdf5 and tf-model_cv.pb. 
 
-# second approach
+# second cnn approach
 In order to use the donkeycar environment for our ardupilot application, a number of files have to be replaced/added in the original donkeycar installation ([installation docs donkeycar](http://docs.donkeycar.com/)). The added/replaced files can be found in the folder _donkeycar_. The advantage of using donkeycar is its integrated environment. 
 
 ### images
@@ -72,6 +72,10 @@ The sliding of the drone to left, right or landing is handled by thread2. A brie
 
 ![figure 3: drone sliding](https://github.com/avncalst/drone_cnn/blob/master/images/thread2.png)
 *Fig. 3: drone sliding*
+
+# ROS-GAZEBO SITL
+### added/modified files
+A _gimbal_rosc_cam_ is added to replace ArduPilot built-in camera with a _ros_cam_ camera
 
 # videos
 * [artificial intelligence for object avoidance - YouTube](https://www.youtube.com/watch?v=9Z6IwYKWYtY&feature=youtu.be)
