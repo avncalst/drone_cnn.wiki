@@ -84,7 +84,7 @@ First launch SITL with a simple shebang script, located in the _ArduCopter_ fold
 
 `../Tools/autotest/sim_vehicle.py -f gazebo-iris --console -L MCCB --map --out 192.168.1.13:15440`
 
-Using the _out_ option enables to connect a windows pc with Mission Planner.
+Using the _--out_ option enables to connect a windows pc with Mission Planner.
 
 ### ArduPilot ROS-GAZEBO
 
@@ -108,4 +108,8 @@ In figure 4 a ROS-GAZEBO Ardupilot image is shown.
 
 
 # references
-The CNN part of the code is inspired on the work of Adrian Rosebrock at [PyImageSearch](https://www.pyimagesearch.com/author/adrian/)
+*The CNN part of the code is inspired on the work of Adrian Rosebrock at [PyImageSearch](https://www.pyimagesearch.com/author/adrian/)
+*Ardupilot
+*Donkeycar
+*ROS
+*GAZEBO
