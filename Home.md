@@ -68,7 +68,7 @@ A python script for obstacle avoidance, _loiter_avoid.py_, is included in folder
 ![figure 2: basic avoidance algorithm](https://github.com/avncalst/drone_cnn/blob/master/images/thread1.png)
 *Fig. 2: basic avoidance algorithm*
 
-The sliding of the drone to left, right or landing is handled by thread2. A brief flowchart of thread 2 is shown in figure 3.
+The sliding of the drone to left, right or landing is handled by thread2. The communication between thread1 and thread2 is done by _Events_. A brief flowchart of thread 2 is shown in figure 3.
 
 ![figure 3: drone sliding](https://github.com/avncalst/drone_cnn/blob/master/images/thread2.png)
 *Fig. 3: drone sliding*
