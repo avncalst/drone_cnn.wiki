@@ -96,7 +96,7 @@ In figure 4 a ROS-GAZEBO Ardupilot image is shown.
 ![figure 4: gazebo](https://github.com/avncalst/drone_cnn/blob/master/images/default_gzclient_camera.jpg)
 *Fig. 4: gazebo image*
 
-# Links
+# links
 
 * [artificial intelligence for object avoidance - YouTube](https://www.youtube.com/watch?v=9Z6IwYKWYtY&feature=youtu.be)
 * [artificial intelligence for object avoidance - DIY blog](https://diydrones.com/profiles/blogs/obstacle-avoidance-using-a-convolution-neural-network) 
