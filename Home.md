@@ -94,9 +94,9 @@ Secondly ROS-GAZEBO is launched  by the shebang script located in the _src_ fold
 
 `bash ros_iris.sh`
 
-In figure 4 a ROS-GAZEBO Ardupilot image is shown. 
-
 Next one can start the donkeycar environment for sitl image collection.
+
+In figure 4 a ROS-GAZEBO Ardupilot image is shown. 
 
 
 ![figure 4: gazebo](https://github.com/avncalst/drone_cnn/blob/master/images/default_gzclient_camera.jpg)
