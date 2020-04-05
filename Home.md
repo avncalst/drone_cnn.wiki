@@ -44,7 +44,7 @@ The pc (windows or linux) installed version of donkeycar is used for training pu
 
 One can also add photos in the appropriate _tub format_ from sorted photos of approach 1, by running _phot2tub.py_. The captured images can be visualized/edited using _tubclean_ (see donkeycar docs), shown in figure 1.
 
-One has also the option to select _ROSCAM_ in _myconfig.py_. In this way a ardupilot-sitl-gazebo environment is integrated in _Donkeycar_. Requirements: installation of ros _web_video_server_ package and _copter_ros.py_ in the parts folder of Donkeycar. This ardupilot-sitl-gazebo integration enables to collect images in the gazebo_iris_world as described above. Further details to be found in the paragraph on ROS-GAZEBO cnn SITL.
+One has also the option to select _ROSCAM_ in _myconfig.py_. In this way a ardupilot-sitl-gazebo environment is integrated in _Donkeycar_. Requirements: installation of ros _web_video_server_ package and _copter_ros.py_ in the _parts_ folder of Donkeycar. This ardupilot-sitl-gazebo integration enables to collect images in the gazebo_iris_world as described above. Further details to be found in the paragraph on ROS-GAZEBO cnn SITL.
 
 ![figure 1: tubclean visualization](https://github.com/avncalst/drone_cnn/blob/master/images/tubclean.png)
 *Fig. 1: tubclean visualization*
@@ -77,7 +77,7 @@ The sliding of the drone to left, right or landing is handled by thread2. The co
 
 # ROS-GAZEBO cnn SITL
 ### added/modified files
-A _gimbal_ros_cam_ folder (comprising a _meshes_ folder, a _model.config_ and a _model.sdf_ file) is added to replace the Gazebo ArduPilot plugin built-in camera with a _ros_cam_ camera. Next the modified folder _models_ contains the _iris_with_ardupilot_ and _iris_with_standoffs_ folders. _pilot_ is a ROS custom subscriber package, containing several folders and files. F.i. the _launch_ folder contains the _iris_world.launch_ file, launched by the _ros_iris.sh_ script. The _iris_world.launch_ file starts a _web_video_server_ node or a rospy subscriber node by un-commenting the nodes. The _autopilot.py_ rospy subscriber script is located in the _src_ folder. The callback function of the python script reads the copter camera images and runs the artificial intelligence avoiding script, similar to the one described above. In the _worlds_ folder one has the customized _iris_arducopter_runway.world_: blue sky, runway deleted and a walking human added.
+A _gimbal_ros_cam_ folder (comprising a _meshes_ folder, a _model.config_ and a _model.sdf_ file) is added to replace the Gazebo ArduPilot plugin built-in camera with a _ros_cam_ camera. Next the modified folder _models_ contains the _iris_with_ardupilot_ and _iris_with_standoffs_ folders. _pilot_ is a ROS custom subscriber package, containing several folders and files. F.i. the _launch_ folder contains the _iris_world.launch_ file, launched by the _ros_iris.sh_ script. The _iris_world.launch_ file starts a _web_video_server_ node or a rospy subscriber node by out-commenting the nodes. The _autopilot.py_ rospy subscriber script is located in the _src_ folder. The callback function of the python script reads the copter camera images and runs the artificial intelligence avoiding script, similar to the one described above. In the _worlds_ folder one has the customized _iris_arducopter_runway.world_: blue sky, runway deleted and a walking human added.
 
 ### ArduPilot SITL
 First launch SITL with a simple shebang script, located in the _ArduCopter_ folder:
@@ -94,7 +94,7 @@ Secondly ROS-GAZEBO is launched  by the shebang script located in the _src_ fold
 
 `bash ros_iris.sh`
 
-Next one can start the donkeycar environment for sitl image collection.
+Next one can start the donkeycar environment for sitl image collection as described above.
 
 In figure 4 a ROS-GAZEBO Ardupilot image is shown. 
 
