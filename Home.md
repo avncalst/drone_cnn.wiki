@@ -86,7 +86,7 @@ First launch SITL with a simple shebang script, located in the _ArduCopter_ fold
 
 `../Tools/autotest/sim_vehicle.py -f gazebo-iris --console -L MCCB --map --out 192.168.1.13:15440`
 
-Using the _--out_ option enables the connection of f.i. a windows pc with Mission Planner.
+Using the _--out_ option enables the connection of f.i. a windows pc with Mission Planner. Enable a joystick module if one wants to control the drone with a Taranis radio.
 
 ### ArduPilot ROS-GAZEBO
 
@@ -94,7 +94,11 @@ Secondly ROS-GAZEBO is launched  by the shebang script located in the _src_ fold
 
 `bash ros_iris.sh`
 
-In figure 4 a ROS-GAZEBO Ardupilot image is shown.
+In figure 4 a ROS-GAZEBO Ardupilot image is shown. 
+
+Next one can start the donkeycar environment for sitl image collection.
+
+
 ![figure 4: gazebo](https://github.com/avncalst/drone_cnn/blob/master/images/default_gzclient_camera.jpg)
 *Fig. 4: gazebo image*
 
