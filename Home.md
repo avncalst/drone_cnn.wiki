@@ -3,7 +3,7 @@ _Welcome to the drone_cnn Wiki!_
 # baseline
 The purpose of this project is to develop a light-weight convolutional neural network (CNN) that runs in real time on a Raspberry Pi 3 (RPi3) to avoid obstacles. Additionally a ROS paragraph is included for ArduCopter SITL-CNN simulation.
 
-This Wiki describes two CNN approaches: a first approach describing the development of a small cnn, and a second approach using the donkeycar environment.
+This Wiki describes three CNN approaches: a first approach describing the development of a small cnn, a second approach using the donkeycar environment, and a third approach using transfer learning by means of a jupyter notebook.
 
 ### Prerequisites: 
 CNN: 
