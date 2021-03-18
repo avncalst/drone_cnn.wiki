@@ -7,7 +7,7 @@ This Wiki describes three CNN approaches: a first approach describing the develo
 
 ### Prerequisites: 
 CNN: 
-Python (version>3.5), Keras + Tensorflow, Opencv 4.1, Dronekit, Ardupilot-PX4, Pi-cam, Donkeycar
+Python (version>3.5), Keras + Tensorflow, Opencv 4.1, Dronekit, Ardupilot-PX4, Pi-cam, Donkeycar, Google Colab
 
 SITL:
 Python (version>2.7, version>3.5 provided rospkg and catkin_pkg installed for python3), ROS Melodic, Gazebo 9, Ardupilot Gazebo plugin, and ROS web_video_server package. In case of python3 create a new_catkin_ws with catkin_make -DPYTHON_EXECUTABLE=/usr/bin/python3 -DPYTHON_INCLUDE_DIR=/usr/include/python3.6m -DPYTHON_LIBRARY=/usr/lib/x86_64-linux-gnu/libpython3.5m.so.
