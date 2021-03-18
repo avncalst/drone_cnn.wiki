@@ -63,6 +63,8 @@ See approach 1. It has to be remarked that the _default_avcnetCV_ model performs
 **remark**:
 If one uses the donkeycar environment, the captured RGB images are converted to BGR images during training. This has to be taken into account during the inference phase, because the cnn network is trained with BGR images.
  
+# third cnn approach
+This third approach relies on transfer learning and is described in the jupyter notebook.
 
 # obstacle avoidance
 A python script for obstacle avoidance, _loiter_avoid.py_, is included in folder rpi3. The script uses multi-threading. Thread1 takes care of AI image processing yielding fly or avoid states depending on the calculated _fly probabilities_ compared to thresholds _Vt1_ and _Vt2_. The basic avoidance algorithm is shown in figure 2.
