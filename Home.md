@@ -70,11 +70,13 @@ This third approach relies on transfer learning and is described in the jupyter 
 A python script for obstacle avoidance, _loiter_avoid.py_, is included in folder rpi3. The script uses multi-threading. Thread1 takes care of AI image processing yielding fly or avoid states depending on the calculated _fly probabilities_ compared to thresholds _Vt1_ and _Vt2_. The basic avoidance algorithm is shown in figure 2.
 
 ![figure 2: basic avoidance algorithm](https://github.com/avncalst/drone_cnn/blob/master/images/thread1.png)
+
 *Fig. 2: basic avoidance algorithm*
 
 The sliding of the drone to left, right or landing is handled by thread2. The communication between thread1 and thread2 is done by _Events_. A brief flowchart of thread 2 is shown in figure 3.
 
 ![figure 3: drone sliding](https://github.com/avncalst/drone_cnn/blob/master/images/thread2.png)
+
 *Fig. 3: drone sliding*
 
 # ROS-GAZEBO cnn SITL
@@ -102,6 +104,7 @@ In figure 4 a ROS-GAZEBO Ardupilot image is shown.
 
 
 ![figure 4: gazebo](https://github.com/avncalst/drone_cnn/blob/master/images/default_gzclient_camera.jpg)
+
 *Fig. 4: gazebo image*
 
 # links
