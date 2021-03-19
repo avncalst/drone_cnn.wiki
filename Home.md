@@ -10,7 +10,7 @@ CNN:
 Python (version>3.5), Keras + Tensorflow, Opencv 4.1, Dronekit, Ardupilot-PX4, Pi-cam, Donkeycar, Google Colab
 
 SITL:
-Python (version>2.7, version>3.5 provided rospkg and catkin_pkg installed for python3), ROS Melodic, Gazebo 9, Ardupilot Gazebo plugin, and ROS web_video_server package. In case of python3 create a new_catkin_ws with catkin_make -DPYTHON_EXECUTABLE=/usr/bin/python3 -DPYTHON_INCLUDE_DIR=/usr/include/python3.6m -DPYTHON_LIBRARY=/usr/lib/x86_64-linux-gnu/libpython3.5m.so.
+Python (version>2.7, version>3.5 provided rospkg and catkin_pkg installed for python3), ROS Melodic, Gazebo 9, Ardupilot Gazebo plugin, and ROS web_video_server package. In case of python3 create a new_catkin_ws with catkin_make -DPYTHON_EXECUTABLE=/usr/bin/python3 -DPYTHON_INCLUDE_DIR=/usr/include/python3.6m -DPYTHON_LIBRARY=/usr/lib/x86_64-linux-gnu/libpython3.6m.so.
 
 # first cnn approach
 The development of the neural network is done in Python using either Ubuntu 18.04 LTS, or Windows 10. The appropriate CNN files are located in the _avcNet_ folder. The compiled CNN file is included in a dedicated _loiter_avoidance_ file on the drone companion computer RPi3. Dronekit is used to communicate with the drone flight controller. Files to be found in the _rpi3_ folder. 
