@@ -117,6 +117,7 @@ In figure 4 a ROS-GAZEBO Ardupilot image is shown.
 * [improved inference speed on rpi3 using Intel's NCS1 - DIY blog](https://diydrones.com/profiles/blogs/improved-inference-speed-on-rpi3-using-intel-s-ncs1)
 * [ardupilot-rover compatible to an autonomous donkeycar - DIY blog](https://diydrones.com/profiles/blogs/adaptation-of-a-ardupilot-rover-to-an-autonomous-donkeycar)
 * [ardupilot-sitl - DIY blog](https://diydrones.com/profiles/blogs/arducopter-sitl-for-artificial-intelligence)
+* [DJI TELLO face tracking - YouTube](https://www.youtube.com/watch?v=x0kjJuWiibs)
 
 
 # references
