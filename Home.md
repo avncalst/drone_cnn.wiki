@@ -118,6 +118,7 @@ In figure 4 a ROS-GAZEBO Ardupilot image is shown.
 * [ardupilot-rover compatible to an autonomous donkeycar - DIY blog](https://diydrones.com/profiles/blogs/adaptation-of-a-ardupilot-rover-to-an-autonomous-donkeycar)
 * [ardupilot-sitl - DIY blog](https://diydrones.com/profiles/blogs/arducopter-sitl-for-artificial-intelligence)
 * [DJI TELLO face tracking - YouTube](https://www.youtube.com/watch?v=x0kjJuWiibs)
+* [DJI TELLO face tracking - DIY blog](https://diydrones.com/profiles/blogs/dji-tello-becomes-smart)
 
 
 # references
