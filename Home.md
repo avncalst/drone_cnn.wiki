@@ -120,6 +120,7 @@ In figure 4 a ROS-GAZEBO Ardupilot image is shown.
 * [DJI TELLO face tracking - YouTube](https://www.youtube.com/watch?v=x0kjJuWiibs)
 * [DJI TELLO face tracking - DIY blog](https://diydrones.com/profiles/blogs/dji-tello-becomes-smart)
 * [AI Python script controls DJI drone](https://www.youtube.com/watch?v=fEGiTKeYNMw)
+* [Quadcopter with OAK-D depthAI](https://www.youtube.com/watch?v=pEtNWOf0yoo)
 
 
 # references
